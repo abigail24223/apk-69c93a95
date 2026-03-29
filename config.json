@@ -1,0 +1,20 @@
+{
+    "app_name": "Aurrex Trade",
+    "package_name": "com.aurrextrade.app",
+    "version": "1.0.0",
+    "version_code": 100,
+    "website_url": "https:\/\/aurrextrade.com\/",
+    "orientation": "both",
+    "fullscreen": false,
+    "enable_splash": true,
+    "splash_color": "#6366f1",
+    "splash_duration": 2,
+    "offline_mode": false,
+    "back_button": true,
+    "file_downloads": true,
+    "description": "Aurrex Trade is a premier online trading platform, providing access to a wide range of financial markets and tools, learn more at https:\/\/aurrextrade.com\/. Download the app to start trading and investing with confidence, utilizing the resources and expertise available on our website.",
+    "build_id": "69c93a9586b8e_1774795413",
+    "app_icon_path": null,
+    "splash_icon_path": null,
+    "created_at": "2026-03-29 14:43:33"
+}
